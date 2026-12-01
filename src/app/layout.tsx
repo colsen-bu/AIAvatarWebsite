@@ -66,7 +66,7 @@ export const metadata: Metadata = {
     url: "https://chrisolsen.work",
     images: [
       {
-        url: "/og.png",
+        url: "/opengraph-image",
         width: 1200,
         height: 630,
         alt: "Christopher Olsen - Cell & Biochemical Assay Scientist Portfolio"
@@ -79,7 +79,7 @@ export const metadata: Metadata = {
     title: "Christopher Olsen - Cell & Biochemical Assay Scientist",
     description: "Christopher Olsen (Chris Olsen) - Interactive portfolio showcasing expertise in cell assays, biotech research, and Python development.",
     creator: "@christopherolsen",
-    images: ["/og.png"]
+    images: ["/opengraph-image"]
   },
   verification: {
     google: process.env.GOOGLE_SITE_VERIFICATION
